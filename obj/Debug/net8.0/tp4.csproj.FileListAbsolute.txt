@@ -1,0 +1,9 @@
+C:\ing4\S2\dotnet\tp4\tp4\obj\Debug\net8.0\tp4.csproj.AssemblyReference.cache
+C:\ing4\S2\dotnet\tp4\tp4\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\ing4\S2\dotnet\tp4\tp4\obj\Debug\net8.0\tp4.GeneratedMSBuildEditorConfig.editorconfig
+C:\ing4\S2\dotnet\tp4\tp4\obj\Debug\net8.0\tp4.AssemblyInfoInputs.cache
+C:\ing4\S2\dotnet\tp4\tp4\obj\Debug\net8.0\tp4.AssemblyInfo.cs
+C:\ing4\S2\dotnet\tp4\tp4\obj\Debug\net8.0\tp4.csproj.CoreCompileInputs.cache
+C:\ing4\S2\dotnet\tp4\tp4\obj\Debug\net8.0\tp4.MvcApplicationPartsAssemblyInfo.cache
+C:\ing4\S2\dotnet\tp4\tp4\obj\Debug\net8.0\tp4.RazorAssemblyInfo.cache
+C:\ing4\S2\dotnet\tp4\tp4\obj\Debug\net8.0\tp4.RazorAssemblyInfo.cs
